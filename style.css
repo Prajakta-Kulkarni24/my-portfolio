@@ -734,3 +734,97 @@ footer {
         align-items: flex-start;
     }
 }
+
+
+/* Light and Dark Theme */
+
+:root {
+    color-scheme: dark;
+    --bg: #080b16;
+    --card: #111729;
+    --white: #f5f5fa;
+    --muted: #a0a8bc;
+    --border: rgba(255,255,255,0.09);
+}
+
+:root.light-theme {
+    color-scheme: light;
+    --bg: #f5f7ff;
+    --card: #ffffff;
+    --white: #202238;
+    --muted: #60677b;
+    --border: rgba(36,42,75,0.14);
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    transition: 0.3s ease;
+}
+
+header {
+    background: var(--bg);
+}
+
+.skills-section,
+.education-section {
+    background: var(--card);
+}
+
+.profile-card,
+.skill-card,
+.project-card,
+.about-content {
+    background: var(--card);
+}
+
+nav a,
+.description,
+.about-content p,
+.skill-card p,
+.project-card p,
+.timeline-item p,
+.contact-description,
+footer {
+    color: var(--muted);
+}
+
+.secondary-btn {
+    color: var(--white);
+}
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--card);
+    color: var(--white);
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+:root.light-theme .profile-card {
+    background: linear-gradient(145deg, #ffffff, #e9eaff);
+}
+
+:root.light-theme .floating-icon {
+    background: #ffffff;
+}
+
+:root.light-theme nav {
+    background: var(--card);
+}
+
+@media(max-width: 750px) {
+    .header-actions {
+        margin-left: auto;
+        margin-right: 15px;
+    }
+}
